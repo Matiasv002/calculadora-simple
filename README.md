@@ -1,2 +1,3 @@
-# calculadora-simple
-Calculadora estilo IOS
+# ejercicio_2_calculadora
+
+A new Flutter project.
